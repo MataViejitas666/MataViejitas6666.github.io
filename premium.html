@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium - Guía Avanzada de Inversiones y Apuestas</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #0d1117 0%, #1a1f2e 100%);
+        }
+        .premium-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(135deg, #2b2d42 0%, #1a1c2e 100%);
+    color: #e8e8e8;
+    padding: 0.7rem 0;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.6);
+    border-bottom: 2px solid #d4af37;
+    z-index: 1000;
+    font-size: 0.9rem;
+}
+
+.premium-header h1 {
+    font-size: 1.2rem;
+    margin: 0;
+    background: linear-gradient(135deg, #ffd700 0%, #ffed4e 50%, #ffd700 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.premium-header .beta-tag {
+    font-size: 0.7rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 15px;
+}
+
+.premium-header p {
+    font-size: 0.75rem;
+    margin: 0.3rem 0;
+}
+
+.premium-header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    padding: 0;
+    margin: 0.5rem 0;
+}
+
+.premium-header nav a {
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    font-size: 0.8rem;
+}
+
+.premium-header nav a:hover {
+    color: #ffd700;
+    background-color: rgba(212,175,55,0.1);
+}
+
+body {
+    margin: 0;
+    padding-top: 110px; /* deja espacio para el header fijo */
+    background: linear-gradient(135deg, #0d1117 0%, #1a1f2e 100%);
+}
+
+        .crypto-detail {
+            background: linear-gradient(135deg, #2a2d3a 0%, #1f2230 100%);
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 10px;
+            border-left: 5px solid #d4af37;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+        .crypto-detail h3 {
+            color: #e8e8e8;
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+        .detail-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+        .detail-item {
+            background: linear-gradient(135deg, #1a1a1a 0%, #252525 100%);
+            padding: 1rem;
+            border-radius: 8px;
+            border: 1px solid #3a3a3a;
+            color: #b8b8b8;
+        }
+        .detail-item strong {
+            color: #d4af37;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        .platform-guide {
+            background: linear-gradient(135deg, #1f1f1f 0%, #2a2a2a 100%);
+            border: 2px solid #3a3a3a;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+        .platform-guide h3 {
+            color: #e8e8e8;
+        }
+        .step-by-step {
+            background: linear-gradient(135deg, #1a1f2e 0%, #252a38 100%);
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border-radius: 8px;
+            border-left: 4px solid #90ee90;
+            color: #c8c8c8;
+        }
+        .step-by-step h4 {
+            color: #90ee90;
+            margin-bottom: 1rem;
+        }
+        .step-by-step ul {
+            color: #b8b8b8;
+        }
+        .step-by-step li {
+            margin-bottom: 0.5rem;
+        }
+        .warning-box {
+            background: linear-gradient(135deg, #3a3320 0%, #2d2a1c 100%);
+            border-left: 5px solid #d4af37;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 5px;
+            color: #e8d7a0;
+        }
+        .warning-box strong {
+            color: #ffd700;
+        }
+        .pro-tip {
+            background: linear-gradient(135deg, #2a2d42 0%, #1f2235 100%);
+            color: #e8e8e8;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 10px;
+            border: 1px solid #d4af37;
+            box-shadow: 0 4px 12px rgba(212,175,55,0.2);
+        }
+        .pro-tip strong {
+            color: #ffd700;
+        }
+        .back-link {
+            display: inline-block;
+            background: linear-gradient(135deg, #2a2d42 0%, #1f2235 100%);
+            color: #e8e8e8;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            margin: 2rem 0;
+            transition: all 0.3s ease;
+            border: 2px solid #d4af37;
+            box-shadow: 0 2px 8px rgba(212,175,55,0.3);
+        }
+        .back-link:hover {
+            background: linear-gradient(135deg, #d4af37 0%, #c9a22e 100%);
+            color: #1a1a1a;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(212,175,55,0.5);
+        }
+        .exclusive-badge {
+            background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+            color: #1a1a1a;
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin-left: 0.5rem;
+            box-shadow: 0 2px 8px rgba(255,215,0,0.4);
+        }
+        .section-divider {
+            border-top: 3px solid #d4af37;
+            margin: 4rem 0 3rem 0;
+            padding-top: 2rem;
+        }
+        .section-divider h2 {
+            color: #e8e8e8;
+        }
+        .tutorial-premium {
+            background: linear-gradient(135deg, #2a2d3a 0%, #1f2230 100%);
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 10px;
+            border-left: 5px solid #d4af37;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+        .tutorial-premium h3 {
+            color: #ffd700;
+            font-size: 1.6rem;
+            margin-bottom: 1rem;
+        }
+        .tutorial-premium ul {
+            color: #b8b8b8;
+        }
+        .tutorial-premium a {
+            color: #d4af37;
+            transition: color 0.3s ease;
+        }
+        .tutorial-premium a:hover {
+            color: #ffd700;
+        }
+        .premium-section h2 {
+            color: #e8e8e8;
+        }
+        .premium-section p {
+            color: #b8b8b8;
+        }
+        .back-link-top {
+    color: #e8e8e8;
+    background: rgba(212,175,55,0.1);
+    border: 1px solid #d4af37;
+    padding: 0.3rem 0.8rem;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.back-link-top:hover {
+    background: linear-gradient(135deg, #d4af37 0%, #c9a22e 100%);
+    color: #1a1a1a;
+    transform: translateY(-1px);
+    box-shadow: 0 3px 10px rgba(212,175,55,0.4);
+}
+
+    </style>
+</head>
+<body>
+    <header class="premium-header">
+        <div class="container">
+            <h1>🌟 CONTENIDO PREMIUM 🌟</h1>
+            <span class="beta-tag">VERSIÓN BETA - EN DESARROLLO</span>
+            <p style="margin-top: 1rem; font-size: 1.2rem;">Acceso exclusivo a análisis profundos, estrategias avanzadas y guías detalladas</p>
+            
+            <nav style="margin-top: 1.5rem;">
+                <ul style="list-style: none; display: flex; justify-content: center; flex-wrap: wrap; gap: 1.5rem; padding: 0;">
+                    <li><a href="#inicio-premium" style="color: #d4af37; text-decoration: none; font-weight: 600; transition: all 0.3s ease; padding: 0.5rem 1rem; border-radius: 5px; border: 1px solid transparent;">Inicio</a></li>
+                    <li><a href="#criptomonedas-premium" style="color: #d4af37; text-decoration: none; font-weight: 600; transition: all 0.3s ease; padding: 0.5rem 1rem; border-radius: 5px; border: 1px solid transparent;">Criptomonedas</a></li>
+                    <li><a href="#apuestas-premium" style="color: #d4af37; text-decoration: none; font-weight: 600; transition: all 0.3s ease; padding: 0.5rem 1rem; border-radius: 5px; border: 1px solid transparent;">Apuestas</a></li>
+                    <li><a href="#inversiones-premium" style="color: #d4af37; text-decoration: none; font-weight: 600; transition: all 0.3s ease; padding: 0.5rem 1rem; border-radius: 5px; border: 1px solid transparent;">Inversiones</a></li>
+                    <li><a href="#tutoriales-premium" style="color: #d4af37; text-decoration: none; font-weight: 600; transition: all 0.3s ease; padding: 0.5rem 1rem; border-radius: 5px; border: 1px solid transparent;">Tutoriales</a></li>
+                   <li><a href="index.html" class="back-link-top">← Volver a la versión gratuita</a></li>
+
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="premium-section" id="inicio-premium">
+            <a href="index.html" class="back-link">← Volver a la versión gratuita</a>
+            
+            <h2 style="color: #667eea; font-size: 2.5rem; margin-bottom: 2rem;" id="criptomonedas-premium">📊 Criptomonedas - Análisis Profundo Premium</h2>
+            
+            <!-- BITCOIN -->
+            <div class="crypto-detail">
+                <h3>💎 Bitcoin (BTC) <span class="exclusive-badge">EXCLUSIVO</span></h3>
+                <p><strong>La criptomoneda que inició todo.</strong> Bitcoin fue creada en 2009 por Satoshi Nakamoto como respuesta a la crisis financiera de 2008. Es la primera implementación exitosa de dinero digital descentralizado.</p>
+                
+                <div class="detail-grid">
+                    <div class="detail-item">
+                        <strong>Tecnología Base:</strong>
+                        Blockchain con Proof of Work (PoW). Cada bloque se mina aproximadamente cada 10 minutos con un tamaño máximo de 1MB.
+                    </div>
+                    <div class="detail-item">
+                        <strong>Suministro Máximo:</strong>
+                        21 millones de BTC. Actualmente en circulación: ~19.5 millones. El último Bitcoin se minará aproximadamente en 2140.
+                    </div>
+                    <div class="detail-item">
+                        <strong>Especialización:</strong>
+                        Reserva de valor digital, el "oro digital". Es la criptomoneda más segura y descentralizada del mercado.
+                    </div>
+                    <div class="detail-item">
+                        <strong>Impacto Económico:</strong>
+                        Ha permitido transacciones sin fronteras, protección contra inflación en países con monedas débiles y acceso financiero a millones de personas sin bancos.
+                    </div>
+                </div>
+
+                <p><strong>¿Por qué los usuarios lo prefieren?</strong> Bitcoin es el activo más líquido del mercado cripto, tiene la mayor capitalización, es aceptado en más lugares que cualquier otra criptomoneda, y su adopción institucional crece constantemente (Tesla, MicroStrategy, fondos de inversión). Es considerado el estándar y punto de referencia de todo el mercado.</p>
+
+                <div class="pro-tip">
+                    <strong>💡 Estrategia Premium:</strong> Bitcoin funciona mejor como inversión a largo plazo (HODL). Utiliza la estrategia DCA (Dollar Cost Averaging): compra una cantidad fija cada semana o mes sin importar el precio. Históricamente, los mejores momentos de acumulación han sido después de correcciones del 50-70%. Mantén el 40-60% de tu portafolio cripto en BTC.
+                </div>
+
+                <div class="warning-box">
+                    <strong>⚠️ Gestión de Riesgo:</strong> La volatilidad puede alcanzar el 80% en mercados bajistas. Nunca inviertas dinero que necesites en menos de 4 años. Usa wallets de hardware (Ledger, Trezor) para cantidades superiores a $1,000 USD.
+                </div>
+            </div>
+
+            <!-- ETHEREUM -->
+            <div class="crypto-detail">
+                <h3>⚡ Ethereum (ETH) <span class="exclusive-badge">EXCLUSIVO</span></h3>
+                <p><strong>La computadora mundial descentralizada.</strong> Lanzado en 2015 por Vitalik Buterin, Ethereum revolucionó blockchain al introducir contratos inteligentes programables. Es la base de DeFi, NFTs y la Web3.</p>
+                
+                <div class="detail-grid">
+                    <div class="detail-item">
+                        <strong>Tecnología Base:</strong>
+                        Blockchain con Proof of Stake (PoS) desde septiembre 2022. Procesa ~15 transacciones por segundo, con escalabilidad mediante Layer 2.
+                    </div>
+                    <div class="detail-item">
+                        <strong>Suministro:</strong>
+                        Sin límite máximo, pero con The Merge se volvió deflacionario. Actualmente ~120 millones de ETH en circulación, con quema constante de tokens.
+                    </div>
+                    <div class="detail-item">
+                        <strong>Especialización:</strong>
+                        Plataforma para aplicaciones descentralizadas (dApps), contratos inteligentes, DeFi, NFTs, DAOs y tokens ERC-20.
+                    </div>
+                    <div class="detail-item">
+                        <strong>Impacto Económico:</strong>
+                        Ha creado un ecosistema financiero paralelo (DeFi) con $50+ billones en valor bloqueado, democratizando servicios financieros sin intermediarios.
+                    </div>
+                </div>
+
+                <p><strong>¿Por qué los usuarios lo prefieren?</strong> Ethereum tiene el ecosistema de desarrolladores más grande en blockchain. La mayoría de proyectos DeFi, NFTs y aplicaciones Web3 se construyen aquí. Tras The Merge, redujo su consumo energético en 99.95% y se volvió deflacionario, lo que aumenta su atractivo como inversión.</p>
+
+                <div class="pro-tip">
+                    <strong>💡 Estrategia Premium:</strong> Ethereum es ideal para inversores que creen en el futuro de las aplicaciones descentralizadas. Considera hacer staking de tus ETH (rendimiento ~4-5% anual) en plataformas como Lido o Rocket Pool. Combina holding con participación en el ecosistema DeFi para maximizar rendimientos. Representa 25-35% de un portafolio cripto diversificado.
+                </div>
+            </div>
+
+            <!-- BINANCE COIN -->
+            <div class="crypto-detail">
+                <h3>🔶 Binance Coin (BNB) <span class="exclusive-badge">EXCLUSIVO</span></h3>
+                <p><strong>El token del exchange más grande del mundo.</strong> BNB fue lanzado en 2017 por Binance como un token de utilidad para reducir comisiones. Hoy es la columna vertebral de BNB Chain (antes Binance Smart Chain).</p>
+                
+                <div class="detail-grid">
+                    <div class="detail-item">
+                        <strong>Tecnología Base:</strong>
+                        BNB Chain con consenso PoSA (Proof of Staked Authority). Procesa ~2,000 transacciones por segundo con comisiones de $0.10-0.50.
+                    </div>
+                    <div class="detail-item">
+                        <strong>Suministro Máximo:</strong>
+                        200 millones originalmente, reducido mediante quemas trimestrales. Meta: llegar a 100 millones. Actualmente ~150 millones en circulación.
+                    </div>
+                    <div class="detail-item">
+                        <strong>Especialización:</strong>
+                        Token de utilidad multi-propósito: descuentos en trading, gas fees en BNB Chain, pagos en comercios, staking y governance.
+                    </div>
+                    <div class="detail-item">
+                        <strong>Impacto Económico:</strong>
+                        Ha creado una alternativa de bajo costo a Ethereum, permitiendo que millones accedan a DeFi sin pagar altas comisiones.
+                    </div>
+                </div>
+
+                <p><strong>¿Por qué los usuarios lo prefieren?</strong> BNB ofrece descuentos del 25% en comisiones de trading en Binance (el exchange con mayor volumen). BNB Chain es significativamente más barato que Ethereum para transacciones. Además, Binance quema BNB trimestralmente, reduciendo el suministro y aumentando potencialmente su valor.</p>
+
+                <div class="pro-tip">
+                    <strong>💡 Estrategia Premium:</strong> BNB es ideal para traders activos en Binance. Los descuentos en comisiones se pagan solos si haces más de 10 trades al mes. Participa en los Launchpools de Binance para ganar nuevos tokens sin riesgo. Representa 10-15% de un portafolio cripto. Considera el riesgo centralizado: BNB está ligado al éxito de Binance como empresa.
+                </div>
+            </div>
+
+            <!-- CARDANO -->
+            <div class="crypto-detail">
+                <h3>🌿 Cardano (ADA) <span class="exclusive-badge">EXCLUSIVO</span></h3>
+                <p><strong>La blockchain académica y sostenible.</strong> Fundado en 2017 por Charles Hoskinson (cofundador de Ethereum), Cardano se desarrolla con investigación académica revisada por pares y metodología científica.</p>
+                
+                <div class="detail-grid">
+                    <div class="detail-item">
+                        <strong>Tecnología Base:</strong>
+                        Ouroboros PoS (primer protocolo PoS demostrado seguro matemáticamente). Consume 0.01% de la energía de Bitcoin.
+                    </div>
+                    <div class="detail-item">
+                        <strong>Suministro Máximo:</strong>
+                        45 mil millones de ADA. Actualmente ~35 mil millones en circulación. Distribución gradual hasta aproximadamente 2030.
+                    </div>
+                    <div class="detail-item">
+                        <strong>Especialización:</strong>
+                        Blockchain de tercera generación enfocada en escalabilidad, interoperabilidad y sostenibilidad. Fuerte en identidad digital y contratos inteligentes verificables.
+                    </div>
+                    <div class="detail-item">
+                        <strong>Impacto Económico:</strong>
+                        Proyectos en África para sistemas de identidad educativa y financiera. Asociaciones con gobiernos para trazabilidad en supply chain.
+                    </div>
+                </div>
+
+                <p><strong>¿Por qué los usuarios lo prefieren?</strong> Cardano tiene un enfoque científico único: cada actualización pasa por revisión académica. Es extremadamente eficiente energéticamente (ideal para usuarios conscientes del medio ambiente). El staking es fácil, sin lockup, con rendimientos del 4-6% anual. La comunidad valora el desarrollo metódico y la visión a largo plazo.</p>
+
+                <div class="pro-tip">
+                    <strong>💡 Estrategia Premium:</strong> Cardano es una apuesta de largo plazo (5-10 años). Haz staking de tus ADA en pools pequeños para ayudar a la descentralización y ganar recompensas. El desarrollo es lento pero sólido. Ideal para 10-15% de portafolio. Sigue las actualizaciones de Hydra (escalabilidad) y Mithril (sincronización rápida).
+                </div>
+            </div>
+
+            <!-- SOLANA -->
+            <div class="crypto-detail">
+                <h3>🚀 Solana (SOL) <span class="exclusive-badge">EXCLUSIVO</span></h3>
+                <p><strong>La blockchain de alto rendimiento.</strong> Lanzada en 2020 por Anatoly Yakovenko, Solana se destaca por su velocidad extrema y bajas comisiones, compitiendo directamente con Ethereum en DeFi y NFTs.</p>
+                
+                <div class="detail-grid">
+                    <div class="detail-item">
+                        <strong>Tecnología Base:</strong>
+                        Proof of History (PoH) + Proof of Stake. Procesa hasta 65,000 transacciones por segundo con tiempos de bloque de 400ms.
+                    </div>
+                    <div class="detail-item">
+                        <strong>Suministro:</strong>
+                        Inflacionario pero decreciente. Actualmente ~430 millones de SOL. Inflación inicial del 8%, reduciendo 15% anual hasta llegar al 1.5%.
+                    </div>
+                    <div class="detail-item">
+                        <strong>Especialización:</strong>
+                        DeFi de alta frecuencia, NFTs, gaming blockchain, aplicaciones Web3 que requieren velocidad extrema. Líder en trading de memecoins y NFTs.
+                    </div>
+                    <div class="detail-item">
+                        <strong>Impacto Económico:</strong>
+                        Ha democratizado el acceso a DeFi con comisiones de $0.00025 por transacción, permitiendo micro-transacciones imposibles en otras cadenas.
+                    </div>
+                </div>
+
+                <p><strong>¿Por qué los usuarios lo prefieren?</strong> Solana ofrece la experiencia más rápida y barata en blockchain. Las transacciones son casi instantáneas y cuestan fracciones de centavo. Es la segunda plataforma más popular para NFTs después de Ethereum. Los desarrolladores la eligen por su velocidad y el ecosistema está en rápido crecimiento tras recuperarse de problemas técnicos de 2022.</p>
+
+                <div class="pro-tip">
+                    <strong>💡 Estrategia Premium:</strong> Solana es para inversores con alta tolerancia al riesgo pero buscando máximo potencial de crecimiento. Ha tenido interrupciones de red en el pasado, pero el equipo mejora constantemente. Participa en el ecosistema: usa Jupiter (DEX), Magic Eden (NFTs), Marinade (staking líquido). Representa 10-15% de portafolio cripto agresivo. Rendimiento de staking: ~7%.
+                </div>
+
+                <div class="warning-box">
+                    <strong>⚠️ Consideración Importante:</strong> Solana ha experimentado caídas de red en el pasado. Aunque se ha mejorado significativamente, no es tan probada como Bitcoin o Ethereum. Diversifica siempre.
+                </div>
+            </div>
+
+            <!-- SECCIÓN DE PLATAFORMAS DE APUESTAS -->
+            <div class="section-divider" id="apuestas-premium">
+                <h2 style="color: #667eea; font-size: 2.5rem; margin-bottom: 2rem;">🎲 Plataformas de Apuestas - Guías Avanzadas Premium</h2>
+            </div>
+
+            <!-- BET365 -->
+            <div class="platform-guide">
+                <h3 style="color: #0e7c3a; font-size: 1.8rem;">🏆 Bet365 - Guía Profesional Detallada</h3>
+                <p><strong>La casa de apuestas más grande del mundo.</strong> Fundada en 2000 en Reino Unido, Bet365 maneja más de 90 millones de clientes en más de 200 países.</p>
+
+                <div class="step-by-step">
+                    <h4>📱 Paso 1: Registro y Verificación Completa</h4>
+                    <p><strong>Cómo crear tu cuenta:</strong></p>
+                    <ul>
+                        <li>Visita bet365.com y haz clic en "Únete ahora"</li>
+                        <li>Completa: nombre, fecha de nacimiento, dirección, email y teléfono</li>
+                        <li>Crea nombre de usuario y contraseña segura (mínimo 8 caracteres, mayúsculas, números)</li>
+                        <li>Ingresa código promocional si tienes uno (puede dar bonos de bienvenida)</li>
+                        <li>Verificación: sube foto de INE/pasaporte y comprobante de domicilio (recibo de luz/agua)</li>
+                        <li>Tiempo de verificación: 24-72 horas generalmente</li>
+                    </ul>
+                </div>
+
+                <div class="step-by-step">
+                    <h4>💰 Paso 2: Depósito y Gestión de Bankroll</h4>
+                    <p><strong>Métodos de depósito recomendados:</strong></p>
+                    <ul>
+                        <li><strong>Tarjetas de crédito/débito:</strong> Instantáneo, sin comisiones. Límite: $50-$5,000 USD</li>
+                        <li><strong>Transferencia bancaria:</strong> 1-3 días, montos grandes. Sin comisiones de Bet365</li>
+                        <li><strong>Monederos electrónicos (Neteller, Skrill):</strong> Instantáneo, ideal para retiros rápidos</li>
+                        <li><strong>Criptomonedas:</strong> Disponible en algunas regiones, rápido y privado</li>
+                    </ul>
+                    <p><strong>Gestión de Bankroll Profesional:</strong></p>
+                    <ul>
+                        <li>Define tu bankroll total (dinero exclusivo para apuestas)</li>
+                        <li>Nunca apuestes más del 1-5% del bankroll en una sola apuesta</li>
+                        <li>Sistema de unidades: 1 unidad = 1% del bankroll. Apuestas normales: 1-2 unidades. Alta confianza: 3-5 unidades</li>
+                        <li>Establece límites de depósito diarios/semanales/mensuales en configuración de cuenta</li>
+                    </ul>
+                </div>
+
+                <div class="step-by-step">
+                    <h4>🎯 Paso 3: Cómo Realizar Apuestas Efectivas</h4>
+                    <p><strong>Tipos de apuestas en Bet365:</strong></p>
+                    <ul>
+                        <li><strong>Simple:</strong> Apuesta a un solo resultado. Más segura, menor multiplicador</li>
+                        <li><strong>Combinada (Parlay):</strong> 2+ eventos en un ticket. Multiplica ganancias pero todos deben acertar</li>
+                        <li><strong>Sistema:</strong> Combinación de apuestas donde algunos errores son permitidos (ej: 3 de 4)</li>
+                        <li><strong>En vivo (In-Play):</strong> Apuestas durante el evento. Las cuotas cambian en tiempo real</li>
+                    </ul>
+                    <p><strong>Proceso de apuesta:</strong></p>
+                    <ul>
+                        <li>Selecciona tu deporte → evento → mercado (ganador, handicap, over/under, etc.)</li>
+                        <li>Haz clic en la cuota para agregar al boleto</li>
+                        <li>Ingresa la cantidad en tu boleto de apuestas (derecha de la pantalla)</li>
+                        <li>Revisa: ganancia potencial, cuota final, eventos seleccionados</li>
+                        <li>Confirma apuesta. Guarda el número de ticket para tracking</li>
+                    </ul>
+                </div>
+
+                <div class="pro-tip">
+                    <strong>💡 Estrategias Premium de Bet365:</strong>
+                    <ul>
+                        <li><strong>Cash Out:</strong> Cierra apuestas antes del final. Usa cuando vas ganando y el momentum cambia. No abuses o perderás valor a largo plazo</li>
+                        <li><strong>Bet Builder:</strong> Crea apuestas personalizadas combinando mercados del mismo evento (ej: Equipo A gana + más de 2.5 goles + jugador X anota)</li>
+                        <li><strong>Estadísticas en vivo:</strong> Usa las estadísticas detalladas en apuestas en vivo (posesión, tiros, corners) para tomar mejores decisiones</li>
+                        <li><strong>Streaming gratis:</strong> Bet365 ofrece transmisión en vivo de miles de eventos si tienes saldo o apostaste en las últimas 24h</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <strong>⚠️ Errores Comunes que Evitar:</strong>
+                    <ul>
+                        <li>No cazar pérdidas (revenge betting): si pierdes, no apuestes más para recuperar</li>
+                        <li>No hagas parlays grandes (5+ eventos): probabilidad de ganar es extremadamente baja</li>
+                        <li>Lee términos de bonos: tienen requisitos de rollover (apostar 10-30x el bono)</li>
+                        <li>No apuestes por tu equipo favorito sin análisis objetivo</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CALIENTE.MX -->
+            <div class="platform-guide">
+                <h3 style="color: #ff4444; font-size: 1.8rem;">🌶️ Caliente.mx - Guía Profesional Detallada</h3>
+                <p><strong>La líder en apuestas deportivas en México.</strong> Con más de 90 años de experiencia (desde casinos físicos), Caliente es la plataforma más confiable y regulada en territorio mexicano.</p>
+
+                <div class="step-by-step">
+                    <h4>📱 Paso 1: Registro Optimizado para México</h4>
+                    <p><strong>Proceso de alta:</strong></p>
+                    <ul>
+                        <li>Accede a caliente.mx desde navegador o descarga la app (iOS/Android)</li>
+                        <li>Clic en "Regístrate" en la esquina superior derecha</li>
+                        <li>Completa formulario: nombre completo, CURP, RFC (opcional pero recomendado), fecha de nacimiento (mayor de 18)</li>
+                        <li>Dirección completa en México, email y celular mexicano</li>
+                        <li>Usuario y contraseña (guarda en lugar seguro)</li>
+                        <li>Acepta términos y verifica que eres mayor de edad</li>
+                        <li>Verificación: INE por ambos lados y selfie con INE</li>
+                        <li>Comprobante de domicilio reciente (no mayor a 3 meses)</li>
+                        <li>Verificación suele tardar 2-48 horas hábiles</li>
+                    </ul>
+                </div>
+
+                <div class="step-by-step">
+                    <h4>💳 Paso 2: Métodos de Pago en México</h4>
+                    <p><strong>Opciones de depósito locales:</strong></p>
+                    <ul>
+                        <li><strong>OXXO Pay:</strong> Genera código, paga en efectivo en cualquier OXXO. Acreditación en 10-30 minutos. Mínimo $100 MXN</li>
+                        <li><strong>SPEI (Transferencia bancaria):</strong> Desde tu banco, instantánea o hasta 24h. Sin comisión</li>
+                        <li><strong>Tarjetas débito/crédito mexicanas:</strong> Visa, Mastercard. Instantáneo. Mínimo $200 MXN</li>
+                        <li><strong>En sucursales Caliente:</strong> Depósito en efectivo en más de 300 sucursales físicas en México</li>
+                    </ul>
+                    <p><strong>Retiros seguros:</strong></p>
+                    <ul>
+                        <li>Transferencia SPEI: 24-72 horas. Gratuito. Debes verificar identidad primero</li>
+                        <li>Retiro en sucursal: Inmediato con código QR. Lleva INE</li>
+                        <li>Requisito: debes haber apostado al menos 1x el monto depositado (política anti-lavado)</li>
+                    </ul>
+                </div>
+
+                <div class="step-by-step">
+                    <h4>⚽ Paso 3: Apostando en Deportes Mexicanos</h4>
+                    <p><strong>Deportes más populares en Caliente.mx:</strong></p>
+                    <ul>
+                        <li><strong>Fútbol mexicano (Liga MX):</strong> Todas las cuotas, props de jugadores, estadísticas detalladas</li>
+                        <li><strong>Fútbol internacional:</strong> Champions League, Premier League, La Liga, etc.</li>
+                        <li><strong>NFL y fútbol americano:</strong> Mercado muy popular en México</li>
+                        <li><strong>Boxeo:</strong> Todas las peleas importantes, especialmente mexicanos</li>
+                        <li><strong>MLB:</strong> Especialmente populares los equipos fronterizos</li>
+                    </ul>
+                    <p><strong>Cómo apostar paso a paso:</strong></p>
+                    <ul>
+                        <li>Navega al deporte en menú izquierdo o busca evento específico</li>
+                        <li>Selecciona liga → partido → tipo de apuesta (ganador, handicap, totales, props)</li>
+                        <li>Haz clic en la cuota (número) para agregar a tu ticket</li>
+                        <li>En el ticket de apuestas (derecha o inferior): ingresa monto en pesos mexicanos</li>
+                        <li>Caliente.mx te muestra ganancia potencial automáticamente</li>
+                        <li>Puedes hacer apuesta simple o agregar más eventos para combinada</li>
+                        <li>Revisa cuidadosamente y presiona "Realizar apuesta"</li>
+                        <li>Guarda el número de ticket (aparece en "Mis apuestas")</li>
+                    </ul>
+                </div>
+
+                <div class="pro-tip">
+                    <strong>💡 Estrategias Premium para Caliente.mx:</strong>
+                    <ul>
+                        <li><strong>Aprovecha promociones locales:</strong> Caliente ofrece bonos semanales, especialmente para Liga MX. Revisa "Promociones" cada lunes</li>
+                        <li><strong>Apuestas en vivo en fútbol mexicano:</strong> Los estadios mexicanos suelen tener patrones (ej: goles después del minuto 60). Usa esto a tu favor</li>
+                        <li><strong>Handicap asiático:</strong> Muy popular en Caliente. Elimina el empate y ofrece mejores cuotas que el 1X2 tradicional</li>
+                        <li><strong>Parlays de Liga MX:</strong> Evita parlays de 4+ equipos. Los "pequeños" sorprenden seguido en México</li>
+                        <li><strong>Programa de lealtad:</strong> Acumula puntos por cada apuesta. Canjea por free bets o bonos</li>
+                        <li><strong>App móvil:</strong> Más rápida que el sitio web. Ideal para apuestas en vivo</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <strong>⚠️ Juego Responsable en México:</strong>
+                    <ul>
+                        <li>Caliente es regulado por SEGOB (Secretaría de Gobernación). Es 100% legal en México</li>
+                        <li>Establece límites: Cuenta → Configuración → Juego Responsable</li>
+                        <li>Puedes auto-excluirte temporalmente (1 mes, 3 meses, 6 meses)</li>
+                        <li>Si sientes que estás perdiendo control, llama a "Jugadores Anónimos México": 55-5025-5225</li>
+                        <li>Nunca pidas prestado para apostar. Solo usa dinero de entretenimiento</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- BLOOMBERG -->
+            <div class="platform-guide">
+                <h3 style="color: #000000; font-size: 1.8rem;">📈 Bloomberg - Plataforma Profesional de Análisis Financiero</h3>
+                <p><strong>El estándar de oro en información financiera.</strong> Utilizado por bancos de inversión, fondos hedge, gobiernos y profesionales financieros en todo el mundo.</p>
+
+                <div class="step-by-step">
+                    <h4>💼 Paso 1: Acceso y Suscripción</h4>
+                    <p><strong>Opciones de acceso:</strong></p>
+                    <ul>
+                        <li><strong>Bloomberg.com (Gratis):</strong> Noticias, artículos, algunos gráficos básicos. Buen punto de inicio</li>
+                        <li><strong>Bloomberg Terminal (~$24,000 USD/año):</strong> Herramienta profesional completa. Requiere capacitación y es para instituciones o traders profesionales</li>
+                        <li><strong>Bloomberg Anywhere:</strong> Versión móvil del Terminal para subscriptores</li>
+                    </ul>
+                    <p><strong>Para principiantes (Bloomberg.com gratis):</strong></p>
+                    <ul>
+                        <li>Crea cuenta gratuita con email</li>
+                        <li>Personaliza tu feed de noticias (sectores, empresas, mercados de interés)</li>
+                        <li>Acceso a: noticias en tiempo real, gráficos básicos, calendarios económicos, análisis de mercado</li>
+                    </ul>
+                </div>
+
+                <div class="step-by-step">
+                    <h4>📊 Paso 2: Cómo Usar Bloomberg para Investigación</h4>
+                    <p><strong>Herramientas esenciales:</strong></p>
+                    <ul>
+                        <li><strong>Buscador de Acciones:</strong> Ingresa ticker (ej: AAPL para Apple). Verás: precio actual, cambio %, gráficos, noticias relacionadas</li>
+                        <li><strong>Calendarios Económicos:</strong> Ve próximos anuncios de tasas de interés, reportes de empleo, inflación (mueven mercados)</li>
+                        <li><strong>Análisis de Analistas:</strong> Recomendaciones de compra/venta de firmas importantes</li>
+                        <li><strong>Comparadores de Sectores:</strong> Ve qué industrias están subiendo o bajando</li>
+                        <li><strong>Alertas:</strong> Configura notificaciones para movimientos importantes en tus acciones</li>
+                    </ul>
+                </div>
+
+                <div class="pro-tip">
+                    <strong>💡 Cómo los Profesionales Usan Bloomberg:</strong>
+                    <ul>
+                        <li><strong>Correlaciones:</strong> Bloomberg muestra cómo se relacionan activos (ej: dólar vs oro, tasas vs bonos)</li>
+                        <li><strong>Sentiment Analysis:</strong> Analiza noticias para ver si el mercado es optimista o pesimista</li>
+                        <li><strong>Sigue a los Smart Money:</strong> Ve qué están comprando instituciones grandes en "Holdings"</li>
+                        <li><strong>Lee los Opinión/Análisis:</strong> Columnistas de Bloomberg dan perspectivas únicas</li>
+                        <li><strong>Compara regiones:</strong> Un sector puede estar en problemas en USA pero fuerte en Asia</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- YAHOO FINANCE -->
+            <div class="platform-guide">
+                <h3 style="color: #7c2ea3; font-size: 1.8rem;">📱 Yahoo Finance - Tu Primer Portal de Inversión</h3>
+                <p><strong>La plataforma gratuita más popular para inversores.</strong> Perfecta para principiantes y suficientemente completa para inversores intermedios.</p>
+
+                <div class="step-by-step">
+                    <h4>🎯 Paso 1: Configuración de Portafolio</h4>
+                    <p><strong>Crear tu primer portafolio de seguimiento:</strong></p>
+                    <ul>
+                        <li>Ve a finance.yahoo.com y crea cuenta Yahoo (gratis)</li>
+                        <li>Clic en "My Portfolio" → "Create New Portfolio"</li>
+                        <li>Agrega acciones/cryptos que posees o quieres seguir</li>
+                        <li>Ingresa precio de compra y cantidad para tracking de ganancias/pérdidas</li>
+                        <li>Yahoo calculará automáticamente tu rendimiento total</li>
+                    </ul>
+                </div>
+
+                <div class="step-by-step">
+                    <h4>📉 Paso 2: Análisis Técnico Básico</h4>
+                    <p><strong>Herramientas de gráficos:</strong></p>
+                    <ul>
+                        <li><strong>Gráficos interactivos:</strong> Cambia a vistas de 1D, 1W, 1M, 1Y, 5Y, Max</li>
+                        <li><strong>Indicadores técnicos:</strong> Añade SMA (media móvil), RSI (sobrecompra/sobreventa), MACD, Bollinger Bands</li>
+                        <li><strong>Comparación:</strong> Compara hasta 5 acciones en el mismo gráfico</li>
+                        <li><strong>Alertas de precio:</strong> Configura notificaciones cuando una acción alcance X precio</li>
+                    </ul>
+                </div>
+
+                <div class="pro-tip">
+                    <strong>💡 Funciones Premium Gratuitas de Yahoo Finance:</strong>
+                    <ul>
+                        <li><strong>Screener de Acciones:</strong> Filtra 8,000+ acciones por criterios (P/E ratio, market cap, sector, etc.)</li>
+                        <li><strong>Análisis de Opciones:</strong> Ve cadenas de opciones completas (calls/puts) para traders avanzados</li>
+                        <li><strong>Datos Fundamentales:</strong> Balance sheets, estados de resultados, flujo de efectivo - todo gratis</li>
+                        <li><strong>Comunidad:</strong> Lee opiniones y análisis de otros inversores en cada acción</li>
+                        <li><strong>App móvil excelente:</strong> Sincroniza portafolios entre dispositivos</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- MORNINGSTAR -->
+            <div class="platform-guide">
+                <h3 style="color: #f47920; font-size: 1.8rem;">⭐ Morningstar - El Sistema de Calificación Definitivo</h3>
+                <p><strong>El análisis más respetado en fondos e inversiones.</strong> Sus calificaciones de estrellas son el estándar de la industria para evaluar fondos mutuos y ETFs.</p>
+
+                <div class="step-by-step">
+                    <h4>⭐ Paso 1: Entendiendo el Sistema de Estrellas</h4>
+                    <p><strong>Cómo funcionan las calificaciones:</strong></p>
+                    <ul>
+                        <li><strong>5 estrellas:</strong> Top 10% de su categoría. Excelente desempeño ajustado por riesgo</li>
+                        <li><strong>4 estrellas:</strong> Top 32.5%. Arriba del promedio</li>
+                        <li><strong>3 estrellas:</strong> Siguiente 35%. Promedio de su categoría</li>
+                        <li><strong>2 estrellas:</strong> Siguiente 22.5%. Bajo el promedio</li>
+                        <li><strong>1 estrella:</strong> Bottom 10%. Peor desempeño</li>
+                    </ul>
+                    <p><strong>Importante:</strong> Las estrellas comparan fondos dentro de la misma categoría (ej: fondos de acciones large-cap vs otros large-cap)</p>
+                </div>
+
+                <div class="step-by-step">
+                    <h4>🔍 Paso 2: Análisis Profundo de Fondos</h4>
+                    <p><strong>Qué revisar antes de invertir en un fondo:</strong></p>
+                    <ul>
+                        <li><strong>Expense Ratio:</strong> Comisión anual. Busca <0.50% para fondos índice, <1% para fondos activos</li>
+                        <li><strong>Morningstar Rating:</strong> Mínimo 3 estrellas. Mejor 4-5</li>
+                        <li><strong>Manager Tenure:</strong> Tiempo del gestor. Prefieres 5+ años (consistencia)</li>
+                        <li><strong>Performance vs Benchmark:</strong> ¿Ha superado su índice de referencia?</li>
+                        <li><strong>Riesgo:</strong> Morningstar clasifica como Low, Below Average, Average, Above Average, High</li>
+                    </ul>
+                </div>
+
+                <div class="pro-tip">
+                    <strong>💡 Estrategia con Morningstar:</strong>
+                    <ul>
+                        <li><strong>Usa el X-Ray de Portafolio:</strong> Ingresa todos tus fondos y ve duplicaciones, exposición por sector, geografía</li>
+                        <li><strong>No solo mires estrellas:</strong> Un fondo 3★ con bajo expense ratio puede ser mejor que 5★ caro</li>
+                        <li><strong>Filtra por "Sustainability Rating":</strong> Para inversión ESG (ambiental, social, governance)</li>
+                        <li><strong>Lee los informes de analistas:</strong> Contenido premium pero hay versiones básicas gratis</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- SECCIÓN DE APLICACIONES DE INVERSIÓN -->
+            <div class="section-divider" id="inversiones-premium">
+                <h2 style="color: #667eea; font-size: 2.5rem; margin-bottom: 2rem;">💼 Aplicaciones de Inversión - Tutoriales Profesionales Premium</h2>
+            </div>
+
+            <!-- INVESTOPEDIA -->
+            <div class="platform-guide">
+                <h3 style="color: #003b5c; font-size: 1.8rem;">📚 Investopedia - Tu Universidad Financiera</h3>
+                <p><strong>El recurso educativo #1 en finanzas.</strong> Más que una app, es una enciclopedia completa con simuladores y cursos.</p>
+
+                <div class="step-by-step">
+                    <h4>🎓 Paso 1: Simulador de Trading Gratuito</h4>
+                    <p><strong>Practica sin riesgo:</strong></p>
+                    <ul>
+                        <li>Crea cuenta en investopedia.com</li>
+                        <li>Ve a "Simulator" → "Join a Game" o crea tu propio juego</li>
+                        <li>Recibes $100,000 USD virtuales para practicar</li>
+                        <li>Opera acciones, opciones, cryptos, forex - todo en tiempo real</li>
+                        <li>Compite en rankings contra otros usuarios</li>
+                        <li>Practica estrategias SIN perder dinero real</li>
+                    </ul>
+                </div>
+
+                <div class="step-by-step">
+                    <h4>📖 Paso 2: Aprende con la Academia</h4>
+                    <p><strong>Cursos recomendados (muchos gratis):</strong></p>
+                    <ul>
+                        <li><strong>"Investing for Beginners":</strong> Conceptos básicos, tipos de activos, diversificación</li>
+                        <li><strong>"Technical Analysis":</strong> Aprende a leer gráficos, patrones, indicadores</li>
+                        <li><strong>"Options Trading":</strong> De básico a avanzado en opciones</li>
+                        <li><strong>"Cryptocurrency":</strong> Blockchain, Bitcoin, altcoins, DeFi</li>
+                    </ul>
+                </div>
+
+                <div class="pro-tip">
+                    <strong>💡 Cómo Maximizar Investopedia:</strong>
+                    <ul>
+                        <li><strong>Diccionario financiero:</strong> Busca CUALQUIER término. Explicaciones claras con ejemplos</li>
+                        <li><strong>Calculadoras:</strong> ROI, compound interest, retirement, mortgage - todas gratuitas</li>
+                        <li><strong>Artículos diarios:</strong> Análisis de mercado, estrategias, noticias explicadas</li>
+                        <li><strong>Videos educativos:</strong> Miles de videos cortos explicando conceptos</li>
+                        <li><strong>Newsletter:</strong> Suscríbete para recibir resúmenes de mercado</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ROBINHOOD -->
+            <div class="platform-guide">
+                <h3 style="color: #00c805; font-size: 1.8rem;">📱 Robinhood - Trading para la Nueva Generación</h3>
+                <p><strong>La app que revolucionó Wall Street.</strong> Trading sin comisiones, interfaz intuitiva, ideal para millennials y Gen Z.</p>
+
+                <div class="step-by-step">
+                    <h4>🚀 Paso 1: Setup Inicial Completo</h4>
+                    <p><strong>Registro y configuración:</strong></p>
+                    <ul>
+                        <li>Descarga app Robinhood (iOS/Android) o usa web</li>
+                        <li>Registro: email, crear contraseña, nombre legal completo</li>
+                        <li>SSN (para usuarios USA) y fecha de nacimiento</li>
+                        <li>Dirección de residencia y ciudadanía</li>
+                        <li>Vincula cuenta bancaria (verificación con micro-depósitos en 1-3 días)</li>
+                        <li>Responde cuestionario de experiencia en inversión (requerido por reguladores)</li>
+                        <li>Verificación de identidad: foto de licencia de conducir o pasaporte</li>
+                    </ul>
+                </div>
+
+                <div class="step-by-step">
+                    <h4>💰 Paso 2: Tu Primera Inversión en Robinhood</h4>
+                    <p><strong>Proceso paso a paso:</strong></p>
+                    <ul>
+                        <li>Deposita fondos: "Account" → "Transfers" → "Deposit" (mínimo $1, instantáneo hasta $1,000)</li>
+                        <li>Busca una acción: usa lupa 🔍 en parte inferior</li>
+                        <li>Investiga: lee perfil de la empresa, ve gráfico, noticias, estadísticas</li>
+                        <li>Clic en "Trade" → "Buy"</li>
+                        <li><strong>Shares vs Dollars:</strong> Elige comprar por cantidad de acciones o por monto en dólares</li>
+                        <li><strong>Market vs Limit Order:</strong> Market = compra al precio actual. Limit = estableces precio máximo</li>
+                        <li>Revisa orden y confirma con "Review" → "Swipe to Submit"</li>
+                        <li>Listo! Eres dueño de la acción</li>
+                    </ul>
+                </div>
+
+                <div class="pro-tip">
+                    <strong>💡 Funciones Premium de Robinhood:</strong>
+                    <ul>
+                        <li><strong>Fractional Shares:</strong> Compra $5 de Amazon (no necesitas $3,000 para 1 acción completa)</li>
+                        <li><strong>Robinhood Gold ($5/mes):</strong> Margin trading, research profesional de Morningstar, Level II market data</li>
+                        <li><strong>Recurring Investments:</strong> Automatiza compras semanales/mensuales (DCA automático)</li>
+                        <li><strong>Dividend Reinvestment:</strong> Reinvierte dividendos automáticamente</li>
+                        <li><strong>Crypto 24/7:</strong> Opera Bitcoin, Ethereum, Dogecoin, etc. sin comisiones las 24 horas</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <strong>⚠️ Precauciones con Robinhood:</strong>
+                    <ul>
+                        <li>Fácil de usar = fácil de sobre-tradear. No hagas más de 2-3 trades por semana si eres principiante</li>
+                        <li>No tiene pattern day trader rule si tienes menos de $25,000. Cuidado con day trading</li>
+                        <li>Evita margin (dinero prestado) hasta que entiendas completamente los riesgos</li>
+                        <li>No sigas ciegamente las inversiones "populares" de la app. Haz tu investigación</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ETORO -->
+            <div class="platform-guide">
+                <h3 style="color: #36c9c4; font-size: 1.8rem;">👥 eToro - La Red Social de Inversión</h3>
+                <p><strong>Invierte copiando a traders exitosos.</strong> eToro combina trading con elementos de redes sociales, permitiendo copy trading único.</p>
+
+                <div class="step-by-step">
+                    <h4>📋 Paso 1: Registro Internacional</h4>
+                    <p><strong>Disponible en 100+ países:</strong></p>
+                    <ul>
+                        <li>Visita etoro.com y clic en "Join Now"</li>
+                        <li>Registra con email o Google/Facebook</li>
+                        <li>Completa perfil: nombre, país, fecha de nacimiento</li>
+                        <li>Cuestionario obligatorio: experiencia, objetivos, tolerancia al riesgo</li>
+                        <li>Verificación: sube ID (pasaporte/INE) y comprobante de domicilio</li>
+                        <li>Depósito mínimo: $50-$200 USD dependiendo del país</li>
+                    </ul>
+                </div>
+
+                <div class="step-by-step">
+                    <h4>🎯 Paso 2: Copy Trading - La Magia de eToro</h4>
+                    <p><strong>Cómo funciona copiar traders:</strong></p>
+                    <ul>
+                        <li>Ve a "Discover" → "Copy People"</li>
+                        <li>Filtra por: rendimiento (12 meses), riesgo, activos que tradean</li>
+                        <li>Analiza perfil del trader: historial, estrategia, portafolio actual</li>
+                        <li><strong>Métricas clave:</strong> % ganancia anual, max drawdown (caída máxima), copiers (cuántos lo siguen)</li>
+                        <li>Selecciona "Copy" → establece monto a copiar ($200 mínimo)</li>
+                        <li>Todas las operaciones del trader se replican automáticamente en tu cuenta proporcionalmente</li>
+                        <li>Puedes copiar hasta 100 traders simultáneamente</li>
+                    </ul>
+                </div>
+
+                <div class="pro-tip">
+                    <strong>💡 Estrategia Profesional de Copy Trading:</strong>
+                    <ul>
+                        <li><strong>Diversifica entre traders:</strong> Copia 5-10 traders con diferentes estrategias (stocks, crypto, commodities)</li>
+                        <li><strong>Busca consistencia:</strong> Mejor 10% anual durante 3 años que 100% en 6 meses (insostenible)</li>
+                        <li><strong>Risk Score:</strong> Mezcla risk 3-4 (conservador) con 5-6 (moderado). Evita 7+ hasta ser experto</li>
+                        <li><strong>Popular Investor:</strong> Lee lo que escriben. Traders serios explican sus estrategias</li>
+                        <li><strong>Stop Loss Automático:</strong> Configura stop-loss en cada copy (ej: para si pierde 15%)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ACORNS -->
+            <div class="platform-guide">
+                <h3 style="color: #4dc4a8; font-size: 1.8rem;">🌱 Acorns - Inversión Automática con Cambio</h3>
+                <p><strong>Invierte sin pensar.</strong> Acorns redondea tus compras e invierte la diferencia automáticamente. Ideal para personas que "no tienen tiempo" para invertir.</p>
+
+                <div class="step-by-step">
+                    <h4>💳 Paso 1: Configuración de Round-Ups</h4>
+                    <p><strong>Cómo funciona la magia:</strong></p>
+                    <ul>
+                        <li>Descarga app Acorns y crea cuenta</li>
+                        <li>Vincula tarjeta de débito/crédito que usas frecuentemente</li>
+                        <li><strong>Round-Ups activados:</strong> Compras $3.50 de café → Acorns redondea a $4.00 e invierte $0.50</li>
+                        <li>Multiplicador opcional: redondea x2, x3, x10 para inversiones más agresivas</li>
+                        <li>Las inversiones se hacen una vez por semana o cuando acumulas $5</li>
+                    </ul>
+                </div>
+
+                <div class="step-by-step">
+                    <h4>📊 Paso 2: Portafolios Automáticos</h4>
+                    <p><strong>Acorns invierte por ti:</strong></p>
+                    <ul>
+                        <li>Respondes 5 preguntas sobre objetivos y riesgo</li>
+                        <li>Acorns recomienda portafolio: Conservador, Moderado, Moderadamente Agresivo, Agresivo, o Muy Agresivo</li>
+                        <li>Cada portafolio es mix de ETFs de Vanguard y BlackRock (bajo costo)</li>
+                        <li>Rebalanceo automático: Acorns ajusta tu mix para mantener objetivos</li>
+                        <li>No eliges acciones individuales - todo es diversificado automáticamente</li>
+                    </ul>
+                </div>
+
+                <div class="pro-tip">
+                    <strong>💡 Maximiza Acorns:</strong>
+                    <ul>
+                        <li><strong>Found Money:</strong> Compra en empresas partners (Nike, Apple, Walmart) y reciben % de vuelta invertido en Acorns</li>
+                        <li><strong>Recurring Investments:</strong> Adicional a round-ups, programa $5-50/semana automático</li>
+                        <li><strong>Acorns Later:</strong> IRA para retiro con ventajas fiscales (si estás en USA)</li>
+                        <li><strong>Acorns Early:</strong> Cuenta de inversión para hijos (UGMA/UTMA)</li>
+                        <li><strong>Costos:</strong> $3-5/mes. Vale la pena si inviertes $100+ mensualmente</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- WEBULL -->
+            <div class="platform-guide">
+                <h3 style="color: #424ecf; font-size: 1.8rem;">📈 Webull - Trading Avanzado Sin Comisiones</h3>
+                <p><strong>Para traders serios.</strong> Webull ofrece herramientas de nivel profesional completamente gratis. Popular entre day traders y análisis técnico.</p>
+
+                <div class="step-by-step">
+                    <h4>🎯 Paso 1: Setup para Trading Activo</h4>
+                    <p><strong>Configuración profesional:</strong></p>
+                    <ul>
+                        <li>Descarga Webull (app superior al sitio web)</li>
+                        <li>Registro: email, SSN (USA), verificación de identidad</li>
+                        <li>Elige tipo de cuenta: Cash Account (sin margin) o Margin Account (requiere $2,000 mínimo)</li>
+                        <li>Vincula banco: ACH transfer para depósitos</li>
+                        <li>Activa Extended Hours Trading (pre-market 4am-9:30am, after-hours 4pm-8pm EST)</li>
+                    </ul>
+                </div>
+
+                <div class="step-by-step">
+                    <h4>📊 Paso 2: Herramientas de Análisis Técnico</h4>
+                    <p><strong>Webull destaca en charts profesionales:</strong></p>
+                    <ul>
+                        <li><strong>60+ indicadores técnicos:</strong> MACD, RSI, Bollinger Bands, Fibonacci, Ichimoku, etc.</li>
+                        <li><strong>Drawing tools:</strong> Trend lines, channels, support/resistance, patrones chartistas</li>
+                        <li><strong>Level II Market Data:</strong> Ve todas las órdenes de compra/venta en tiempo real (gratis en Webull, $100+/mes en otros brokers)</li>
+                        <li><strong>Time & Sales:</strong> Ve cada transacción ejecutada, tamaño, precio</li>
+                        <li><strong>Screener avanzado:</strong> Filtra por gaps, volumen inusual, patrones técnicos</li>
+                        <li><strong>Paper Trading:</strong> Practica con cuenta demo de $1M antes de arriesgar dinero real</li>
+                    </ul>
+                </div>
+
+                <div class="pro-tip">
+                    <strong>💡 Estrategias Avanzadas en Webull:</strong>
+                    <ul>
+                        <li><strong>Pre-Market Trading:</strong> Grandes movimientos ocurren antes de las 9:30am tras noticias. Usa límit orders</li>
+                        <li><strong>Options Trading:</strong> Webull tiene excelente interfaz para spreads, iron condors, butterflies</li>
+                        <li><strong>Short Selling:</strong> Disponible con margin account. Gana cuando acciones bajan</li>
+                        <li><strong>Crypto 24/7:</strong> Sin comisiones en Bitcoin, Ethereum, y más</li>
+                        <li><strong>Alerts inteligentes:</strong> Notificaciones de price, volume, technical indicators</li>
+                    </ul>
+                </div>
+
+                <div class="warning-box">
+                    <strong>⚠️ Para Traders Avanzados:</strong>
+                    <ul>
+                        <li>Webull es poderoso pero puede abrumar a principiantes. Empieza con paper trading</li>
+                        <li>Pattern Day Trader Rule: Si haces 4+ day trades en 5 días con menos de $25k, te bloquean 90 días</li>
+                        <li>Margin trading amplifica ganancias Y pérdidas. Puedes perder más de lo invertido</li>
+                        <li>Extended hours tienen menos liquidez = spreads más amplios y volatilidad mayor</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- SECCIÓN DE TUTORIALES PREMIUM -->
+            <div class="section-divider" id="tutoriales-premium">
+                <h2 style="color: #667eea; font-size: 2.5rem; margin-bottom: 2rem;">📚 Tutoriales Premium - Guías Completas PDF</h2>
+                <p style="font-size: 1.2rem; color: #555; margin-bottom: 2rem;">Descarga guías profesionales detalladas con estrategias avanzadas, casos de estudio reales y hojas de trabajo prácticas.</p>
+            </div>
+
+            <!-- BET365 TUTORIAL -->
+            <div class="tutorial-premium">
+                <h3>🏆 Bet365 - Guía Profesional Completa Premium</h3>
+                <p><strong>Contenido exclusivo del PDF:</strong></p>
+                <ul>
+                    <li>✅ Registro paso a paso con screenshots (15 páginas)</li>
+                    <li>✅ Estrategias de bankroll management profesional con fórmulas Kelly Criterion</li>
+                    <li>✅ Análisis de cuotas: cómo identificar value bets y arbitraje</li>
+                    <li>✅ Guía completa de mercados asiáticos (handicap asiático, over/under asiático)</li>
+                    <li>✅ Estrategias de apuestas en vivo: patrones de momentum y timing óptimo</li>
+                    <li>✅ Cash Out avanzado: calculadora de cuándo usar y cuándo evitar</li>
+                    <li>✅ Bet Builder mastery: combinaciones rentables estadísticamente probadas</li>
+                    <li>✅ Bonos y promociones: cómo maximizar rollover requirements</li>
+                    <li>✅ 20 casos de estudio reales con análisis completo</li>
+                    <li>✅ Hojas de tracking de apuestas (Excel templates)</li>
+                </ul>
+                <p><strong>🎥 Video tutorial complementario (español):</strong> <a href="https://www.youtube.com/watch?v=MDRp9tGtUY4" target="_blank">¿Cómo APOSTAR en bet365? La GUIA definitiva</a></p>
+                <p><strong>📥 Descarga:</strong> <a href="pdfs/premium/guia_bet365_premium.pdf" target="_blank" style="color: #667eea; font-weight: bold;">Descargar Guía Premium Bet365 (PDF - 10 páginas)</a></p>
+                
+                <div class="warning-box" style="margin-top: 1rem;">
+                    <strong>⚠️ Consejo de Experto Premium:</strong> Nunca apuestes más del 2-3% de tu bankroll total en una sola apuesta, incluso en las que consideres "seguras". Las rachas de pérdidas son inevitables. Usa el sistema de unidades: 1 unidad = 1% del bankroll. Apuestas regulares: 1-2 unidades. Alta confianza: 3-5 unidades. Nunca más de 5 unidades en una apuesta.
+                </div>
+            </div>
+
+            <!-- CALIENTE.MX TUTORIAL -->
+            <div class="tutorial-premium">
+                <h3>🌶️ Caliente.mx - Guía Especializada para México Premium</h3>
+                <p><strong>Contenido exclusivo del PDF:</strong></p>
+                <ul>
+                    <li>✅ Registro y verificación en México con INE: proceso completo ilustrado</li>
+                    <li>✅ Métodos de depósito mexicanos: OXXO, SPEI, tarjetas - guía detallada</li>
+                    <li>✅ Estrategias específicas para Liga MX: patrones de equipos, análisis de jornadas</li>
+                    <li>✅ Handicap mexicano vs asiático: diferencias y cuándo usar cada uno</li>
+                    <li>✅ Apuestas en vivo en fútbol mexicano: timing de goles, patrones de equipos</li>
+                    <li>✅ Promociones semanales de Caliente: cómo maximizar bonos y free bets</li>
+                    <li>✅ NFL y deportes estadounidenses: estrategias para mercado mexicano</li>
+                    <li>✅ Parlays inteligentes: evitar trampas comunes en apuestas combinadas</li>
+                    <li>✅ Retiros seguros y rápidos: mejores prácticas</li>
+                    <li>✅ Programa de lealtad: maximiza puntos Caliente</li>
+                    <li>✅ 15 casos de estudio de Liga MX con análisis estadístico</li>
+                    <li>✅ Calculadora de ROI y tracking específico para México</li>
+                </ul>
+                <p><strong>🎥 Video tutorial complementario (español):</strong> <a href="https://www.youtube.com/watch?v=hUR2F5F4Ad0" target="_blank">¿Cómo APOSTAR en Caliente.mx? La GUIA definitiva</a></p>
+                <p><strong>📥 Descarga:</strong> <a href="pdfs/premium/guia_caliente_premium.pdf" target="_blank" style="color: #667eea; font-weight: bold;">Descargar Guía Premium Caliente.mx (PDF - 10 páginas)</a></p>
+                
+                <div class="warning-box" style="margin-top: 1rem;">
+                    <strong>⚠️ Consejo de Experto Premium:</strong> En Liga MX, los equipos "grandes" pierden con equipos "chicos" más frecuentemente que en otras ligas. No confíes ciegamente en nombres. Analiza forma reciente (últimos 5 partidos), lesiones clave, y si juegan entre semana (Copa MX o torneos internacionales causan rotaciones). Establece límites semanales de $500-2,000 MXN según tu presupuesto.
+                </div>
+            </div>
+
+            <!-- BLOOMBERG TUTORIAL -->
+            <div class="tutorial-premium">
+                <h3>📈 Bloomberg - Guía Profesional de Análisis Financiero Premium</h3>
+                <p><strong>Contenido exclusivo del PDF:</strong></p>
+                <ul>
+                    <li>✅ Navegación completa de Bloomberg.com: todas las secciones explicadas</li>
+                    <li>✅ Cómo leer informes económicos: NFP, CPI, FOMC - impacto en mercados</li>
+                    <li>✅ Análisis de correlaciones: dólar vs oro, tasas vs bonos, VIX vs S&P500</li>
+                    <li>✅ Bloomberg Terminal básico: introducción a funciones principales (para usuarios con acceso)</li>
+                    <li>✅ Calendarios económicos: qué eventos mueven mercados y cómo anticiparse</li>
+                    <li>✅ Análisis de sectores: identificar rotación sectorial antes que el mercado</li>
+                    <li>✅ Fixed Income: entender mercado de bonos y su impacto en acciones</li>
+                    <li>✅ Commodities: petróleo, oro, cobre como indicadores económicos</li>
+                    <li>✅ Análisis de sentimiento: cómo interpretar optimismo/pesimismo del mercado</li>
+                    <li>✅ 10 estrategias macro usando datos de Bloomberg</li>
+                </ul>
+                <p><strong>📥 Descarga:</strong> <a href="pdfs/premium/guia_bloomberg_premium.pdf" target="_blank" style="color: #667eea; font-weight: bold;">Descargar Guía Premium Bloomberg (PDF - 10 páginas)</a></p>
+                
+                <div class="pro-tip" style="margin-top: 1rem;">
+                    <strong>💡 Estrategia Premium:</strong> Sigue los "Bloomberg Opinion" columnists como Mohamed El-Erian, Matt Levine, y John Authers. Sus análisis te darán perspectivas que el mercado aún no ha procesado. Configura alertas para anuncios de la Fed, reportes de empleo USA, y earnings de las 7 Magníficas (Apple, Microsoft, Google, Amazon, Meta, Tesla, Nvidia).
+                </div>
+            </div>
+
+            <!-- YAHOO FINANCE TUTORIAL -->
+            <div class="tutorial-premium">
+                <h3>📱 Yahoo Finance - Guía Completa para Inversores Premium</h3>
+                <p><strong>Contenido exclusivo del PDF:</strong></p>
+                <ul>
+                    <li>✅ Setup completo de portafolio de seguimiento con tracking automático</li>
+                    <li>✅ Screener avanzado: 50+ criterios para encontrar acciones infravaloradas</li>
+                    <li>✅ Análisis técnico: guía de 15 indicadores principales con ejemplos visuales</li>
+                    <li>✅ Análisis fundamental: cómo leer P/E, PEG, EV/EBITDA, y otros ratios</li>
+                    <li>✅ Cadenas de opciones: entender calls, puts, implied volatility</li>
+                    <li>✅ Dividendos: estrategia de dividend growth investing</li>
+                    <li>✅ ETFs vs fondos mutuos: comparaciones detalladas</li>
+                    <li>✅ Alertas inteligentes: configuración óptima para diferentes estrategias</li>
+                    <li>✅ Integración con Excel: exportar data para análisis profundo</li>
+                    <li>✅ 25 estrategias de screening con backtesting histórico</li>
+                </ul>
+                <p><strong>📥 Descarga:</strong> <a href="pdfs/premium/guia_yahoo_finance_premium.pdf" target="_blank" style="color: #667eea; font-weight: bold;">Descargar Guía Premium Yahoo Finance (PDF - 10 páginas)</a></p>
+                
+                <div class="pro-tip" style="margin-top: 1rem;">
+                    <strong>💡 Estrategia Premium:</strong> Usa el screener para encontrar "Dividend Aristocrats" (empresas con 25+ años aumentando dividendos). Filtra por: Dividend Yield >3%, Payout Ratio <60%, P/E <20. Estas empresas son sólidas para inversión de largo plazo. Configura alertas si caen 10%+ para oportunidades de compra.
+                </div>
+            </div>
+
+            <!-- MORNINGSTAR TUTORIAL -->
+            <div class="tutorial-premium">
+                <h3>⭐ Morningstar - Guía Avanzada de Análisis de Fondos Premium</h3>
+                <p><strong>Contenido exclusivo del PDF:</strong></p>
+                <ul>
+                    <li>✅ Sistema de estrellas explicado: metodología completa y cómo interpretarlo</li>
+                    <li>✅ Análisis de expense ratios: cuánto realmente importan las comisiones</li>
+                    <li>✅ Morningstar Style Box: entender large/mid/small cap y value/blend/growth</li>
+                    <li>✅ Comparación de fondos índice vs fondos activos: datos históricos de 20 años</li>
+                    <li>✅ X-Ray de portafolio: eliminar duplicaciones y optimizar diversificación</li>
+                    <li>✅ Sustainability Rating: inversión ESG (ambiental, social, governance)</li>
+                    <li>✅ Manager analysis: qué buscar en un gestor de fondos</li>
+                    <li>✅ Target-date funds: cómo elegir para retiro</li>
+                    <li>✅ International funds: diversificación geográfica inteligente</li>
+                    <li>✅ 30 portafolios modelo según edad y perfil de riesgo</li>
+                </ul>
+                <p><strong>📥 Descarga:</strong> <a href="pdfs/premium/guia_morningstar_premium.pdf" target="_blank" style="color: #667eea; font-weight: bold;">Descargar Guía Premium Morningstar (PDF - 10 páginas)</a></p>
+                
+                <div class="pro-tip" style="margin-top: 1rem;">
+                    <strong>💡 Estrategia Premium:</strong> Para inversores pasivos, busca fondos índice 5★ con expense ratio <0.20%. Para inversores activos buscando alpha, busca fondos activos 4-5★ con expense ratio <1% y manager tenure >7 años. Usa X-Ray anualmente para rebalancear si un sector supera 25% de tu portafolio.
+                </div>
+            </div>
+
+            <!-- INVESTOPEDIA TUTORIAL -->
+            <div class="tutorial-premium">
+                <h3>📚 Investopedia - Guía Completa de Educación Financiera Premium</h3>
+                <p><strong>Contenido exclusivo del PDF:</strong></p>
+                <ul>
+                    <li>✅ Simulador de trading: estrategias para competir en rankings</li>
+                    <li>✅ Cursos recomendados: roadmap de aprendizaje de 0 a avanzado</li>
+                    <li>✅ Diccionario financiero: 500+ términos esenciales explicados</li>
+                    <li>✅ Calculadoras financieras: retirement, mortgage, compound interest - ejemplos prácticos</li>
+                    <li>✅ Análisis técnico desde cero: patrones chartistas, indicadores, timing</li>
+                    <li>✅ Options trading: spreads, straddles, iron condors con ejemplos visuales</li>
+                    <li>✅ Cryptocurrency fundamentals: blockchain, DeFi, staking explicado claramente</li>
+                    <li>✅ Tax strategies: optimización fiscal para inversores (USA focus)</li>
+                    <li>✅ Behavioral finance: evita errores psicológicos comunes</li>
+                    <li>✅ Plan de estudio de 12 meses para convertirte en inversor informado</li>
+                </ul>
+                <p><strong>📥 Descarga:</strong> <a href="pdfs/premium/guia_investopedia_premium.pdf" target="_blank" style="color: #667eea; font-weight: bold;">Descargar Guía Premium Investopedia (PDF - 10 páginas)</a></p>
+                
+                <div class="pro-tip" style="margin-top: 1rem;">
+                    <strong>💡 Estrategia Premium:</strong> Dedica 30 minutos diarios a Investopedia Academy durante 3 meses. Combina teoría con práctica en el simulador. Comienza con "Investing for Beginners" → "Technical Analysis" → "Options Trading" en ese orden. Lee mínimo un artículo diario de su feed. En 6 meses tendrás conocimientos equivalentes a un curso universitario de finanzas.
+                </div>
+            </div>
+
+            <!-- ROBINHOOD TUTORIAL -->
+            <div class="tutorial-premium">
+                <h3>📱 Robinhood - Guía Completa de Trading Sin Comisiones Premium</h3>
+                <p><strong>Contenido exclusivo del PDF:</strong></p>
+                <ul>
+                    <li>✅ Setup completo: desde descarga hasta primera inversión (con screenshots)</li>
+                    <li>✅ Fractional shares: cómo armar portafolio con $100</li>
+                    <li>✅ Recurring investments: automatización completa estilo DCA</li>
+                    <li>✅ Dividend reinvestment: maximiza compound interest</li>
+                    <li>✅ Robinhood Gold: vale la pena? Análisis cost-benefit completo</li>
+                    <li>✅ Options trading en Robinhood: interfaz simplificada explicada</li>
+                    <li>✅ Crypto 24/7: trading nocturno de Bitcoin, Ethereum, Dogecoin</li>
+                    <li>✅ Margin trading: riesgos y estrategias conservadoras</li>
+                    <li>✅ Tax documents: cómo leer 1099 para declaración de impuestos</li>
+                    <li>✅ Evitar Pattern Day Trader: estrategias si tienes menos de $25k</li>
+                    <li>✅ 20 portafolios modelo desde $100 hasta $10,000</li>
+                </ul>
+                <p><strong>📥 Descarga:</strong> <a href="pdfs/premium/guia_robinhood_premium.pdf" target="_blank" style="color: #667eea; font-weight: bold;">Descargar Guía Premium Robinhood (PDF - 10 páginas)</a></p>
+                
+                <div class="warning-box" style="margin-top: 1rem;">
+                    <strong>⚠️ Consejo de Experto Premium:</strong> Robinhood es excelente para buy-and-hold, pero peligroso para day trading emocional. Establece regla personal: máximo 2 trades por semana. Usa recurring investments para eliminar emociones. Si tienes menos de $25k, evita completamente day trading o quedarás bloqueado 90 días. Invierte en ETFs diversificados (VOO, VTI) antes que acciones individuales.
+                </div>
+            </div>
+
+            <!-- ETORO TUTORIAL -->
+            <div class="tutorial-premium">
+                <h3>👥 eToro - Guía Avanzada de Copy Trading Premium</h3>
+                <p><strong>Contenido exclusivo del PDF:</strong></p>
+                <ul>
+                    <li>✅ Registro internacional: proceso completo para 100+ países</li>
+                    <li>✅ Copy Trading masterclass: cómo seleccionar traders ganadores</li>
+                    <li>✅ Análisis de métricas: drawdown, Sharpe ratio, consistencia</li>
+                    <li>✅ Diversificación de copy portfolio: 5-10 traders óptimos</li>
+                    <li>✅ Risk management en copy trading: stop-loss automático</li>
+                    <li>✅ Popular Investor Program: cómo convertirte en trader copiado</li>
+                    <li>✅ Social trading: analizar sentimiento de la comunidad</li>
+                    <li>✅ CopyPortfolios: fondos temáticos automatizados</li>
+                    <li>✅ Crypto trading: Bitcoin, Ethereum, staking en eToro</li>
+                    <li>✅ Comparación: copy trading vs inversión tradicional - 10 años de datos</li>
+                    <li>✅ 15 perfiles de traders recomendados con análisis profundo</li>
+                </ul>
+                <p><strong>📥 Descarga:</strong> <a href="pdfs/premium/guia_etoro_premium.pdf" target="_blank" style="color: #667eea; font-weight: bold;">Descargar Guía Premium eToro (PDF - 10 páginas)</a></p>
+                
+                <div class="pro-tip" style="margin-top: 1rem;">
+                    <strong>💡 Estrategia Premium:</strong> Copia 7-10 traders: 3 conservadores (risk 3-4), 4 moderados (risk 5-6), 2-3 agresivos (risk 6-7). Distribuye: 40% conservadores, 40% moderados, 20% agresivos. Revisa performance mensualmente. Si un trader pierde 15% en 3 meses consecutivos, reemplázalo. Busca traders con min 2 años de historial y máximo drawdown <25%.
+                </div>
+            </div>
+
+            <!-- ACORNS TUTORIAL -->
+            <div class="tutorial-premium">
+                <h3>🌱 Acorns - Guía de Inversión Automática Premium</h3>
+                <p><strong>Contenido exclusivo del PDF:</strong></p>
+                <ul>
+                    <li>✅ Setup completo: vinculación de cuentas y configuración de round-ups</li>
+                    <li>✅ Multiplicadores de round-ups: cuándo usar x2, x3, x10</li>
+                    <li>✅ Portafolios automáticos: cuál elegir según edad y objetivos</li>
+                    <li>✅ Found Money: catálogo completo de 350+ empresas partners</li>
+                    <li>✅ Recurring investments: optimizar contribuciones automáticas</li>
+                    <li>✅ Acorns Later (IRA): planificación de retiro con ventajas fiscales</li>
+                    <li>✅ Acorns Early: cuentas de inversión para hijos</li>
+                    <li>✅ Análisis de costos: cuándo Acorns vale la pena vs otras apps</li>
+                    <li>✅ Estrategia "set and forget": inversión pasiva optimizada</li>
+                    <li>✅ Proyecciones: cómo $5 diarios se convierten en $500k en 30 años</li>
+                </ul>
+                <p><strong>📥 Descarga:</strong> <a href="pdfs/premium/guia_acorns_premium.pdf" target="_blank" style="color: #667eea; font-weight: bold;">Descargar Guía Premium Acorns (PDF - 10 páginas)</a></p>
+                
+                <div class="pro-tip" style="margin-top: 1rem;">
+                    <strong>💡 Estrategia Premium:</strong> Combina round-ups x2 + recurring investment de $50/semana. Esto resulta en ~$200-300/mes invertidos automáticamente. Activa Found Money y úsalo estratégicamente: compras que ya harías (Apple, Nike, Walmart) te dan % extra. Para personas de 20-30 años: portafolio Agresivo. 30-40: Moderadamente Agresivo. 40-50: Moderado. 50+: Conservador.
+                </div>
+            </div>
+
+            <!-- WEBULL TUTORIAL -->
+            <div class="tutorial-premium">
+                <h3>📈 Webull - Guía Profesional de Trading Avanzado Premium</h3>
+                <p><strong>Contenido exclusivo del PDF:</strong></p>
+                <ul>
+                    <li>✅ Setup de cuenta: Cash vs Margin account explicado</li>
+                    <li>✅ Extended hours trading: estrategias de pre-market y after-hours</li>
+                    <li>✅ Análisis técnico avanzado: guía de 60+ indicadores con ejemplos</li>
+                    <li>✅ Level II market data: cómo leer order book para anticipar movimientos</li>
+                    <li>✅ Time & Sales: identificar institutional buying/selling</li>
+                    <li>✅ Screener profesional: 75+ filtros para day trading y swing trading</li>
+                    <li>✅ Options strategies: vertical spreads, iron condors, calendar spreads</li>
+                    <li>✅ Short selling: cuándo y cómo shortear acciones sobrevaloradas</li>
+                    <li>✅ Paper trading: 50 ejercicios prácticos antes de usar dinero real</li>
+                    <li>✅ Risk management: position sizing, stop-losses, risk-reward ratios</li>
+                    <li>✅ Day trading setups: 10 patrones probados con win rate >60%</li>
+                    <li>✅ Swing trading: estrategias de 3-10 días holding period</li>
+                </ul>
+                <p><strong>📥 Descarga:</strong> <a href="pdfs/premium/guia_webull_premium.pdf" target="_blank" style="color: #667eea; font-weight: bold;">Descargar Guía Premium Webull (PDF - 10 páginas)</a></p>
+                
+                <div class="warning-box" style="margin-top: 1rem;">
+                    <strong>⚠️ Consejo de Experto Premium:</strong> Webull es para traders serios. NO empieces con dinero real hasta completar mínimo 3 meses de paper trading con ganancia consistente. Pattern Day Trader rule destruye a principiantes: necesitas $25k para day trade libremente, o limítate a 3 day trades por 5 días. Usa stop-losses religiosamente: máximo 1-2% de capital por trade. El 90% de day traders pierden - asegúrate de estar en el 10%.
+                </div>
+            </div>
+
+            <!-- MENSAJE FINAL PREMIUM -->
+            <div style="background: linear-gradient(135deg, #2a2d42 0%, #1f2235 100%); color: #e8e8e8; padding: 3rem; border-radius: 15px; margin-top: 4rem; text-align: center; border: 2px solid #d4af37; box-shadow: 0 8px 25px rgba(212,175,55,0.3);">
+                <h2 style="font-size: 2rem; margin-bottom: 1rem; background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">🎓 ¡Felicidades por llegar hasta aquí!</h2>
+                <p style="font-size: 1.2rem; margin-bottom: 1.5rem; color: #c8c8c8;">Has accedido al contenido premium sobre inversiones y apuestas en español. Todos los PDFs incluyen:</p>
+                <ul style="text-align: left; max-width: 800px; margin: 0 auto 2rem auto; font-size: 1.1rem; color: #b8b8b8;">
+                    <li style="margin-bottom: 0.8rem;"><span style="color: #ffd700;">✅</span> Estrategias paso a paso con ejemplos reales</li>
+                    <li style="margin-bottom: 0.8rem;"><span style="color: #ffd700;">✅</span> Casos de estudio analizados por profesionales</li>
+                    <li style="margin-bottom: 0.8rem;"><span style="color: #ffd700;">✅</span> Errores comunes y cómo evitarlos</li>
+                </ul>
+                <p style="font-size: 1rem; color: #b8b8b8; margin-top: 2rem;"><strong style="color: #ffd700;">Nota:</strong> Esta es una versión BETA. Los PDFs se encuentran en desarrollo. Algunas guías pueden no estar disponibles aún o almenos no al completo. Estamos trabajando en mejorar el contenido.</p>
+                <p style="font-size: 1rem; color: #e8d7a0; margin-top: 1rem;">⚠️ <strong style="color: #ffd700;">Recordatorio Importante:</strong> Invierte y apuesta de manera responsable. Nunca arriesgues dinero que no puedas permitirte perder. Este contenido es educativo y no constituye asesoría financiera profesional.</p>
+                
+                <a href="index.html" class="back-link" style="margin-top: 2rem;">← Volver a la página principal</a>
+            </div>
+
+        </div>
+    </main>
+
+    <footer style="background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%); color: #e8e8e8; padding: 2rem 0; text-align: center; margin-top: 3rem; border-top: 2px solid #d4af37;">
+        <div class="container">
+            <p>&copy; 2025 Todos los derechos reservados - Guía de Inversiones y Apuestas (Versión Premium BETA)</p>
+            <p style="margin-top: 0.5rem; font-size: 0.9rem; color: #b8b8b8;">Contenido en desarrollo | Prototipo educativo</p>
+        </div>
+    </footer>
+
+    <script>
+        // Script para hacer el header más pequeño al hacer scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('.premium-header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth scroll para los enlaces de navegación
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerHeight = document.querySelector('.premium-header').offsetHeight;
+                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - headerHeight - 20;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
